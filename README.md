@@ -1,2 +1,21 @@
 # DimeApp
-Une application qui de calculer et savoir la dîme à payer à l'église 
+{
+  "name": "Calculateur de Dîme",
+  "short_name": "DîmeApp",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f0f4f8",
+  "theme_color": "#3498db",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
